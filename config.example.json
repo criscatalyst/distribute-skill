@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to config.json (gitignored) and fill with YOUR Late account IDs. Get them from GET https://getlate.dev/api/v1/accounts",
+  "late_accounts": {
+    "instagram": {"accountId": "YOUR_INSTAGRAM_ACCOUNT_ID", "profileId": "YOUR_PROFILE_ID"},
+    "threads":   {"accountId": "YOUR_THREADS_ACCOUNT_ID",   "profileId": "YOUR_PROFILE_ID"},
+    "tiktok":    {"accountId": "YOUR_TIKTOK_ACCOUNT_ID",    "profileId": "YOUR_PROFILE_ID"},
+    "twitter":   {"accountId": "YOUR_TWITTER_ACCOUNT_ID",   "profileId": "YOUR_PROFILE_ID"},
+    "youtube":   {"accountId": "YOUR_YOUTUBE_ACCOUNT_ID",   "profileId": "YOUR_PROFILE_ID"}
+  }
+}

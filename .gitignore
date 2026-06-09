@@ -1,0 +1,8 @@
+config.json
+state/
+*.mp4
+*.mp3
+*.png
+__pycache__/
+.DS_Store
+.claude/
